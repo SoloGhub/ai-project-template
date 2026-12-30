@@ -15,7 +15,7 @@
 bash .devcontainer/login.sh
 ```
 
-بيدخّلك Codex الأول وبعده Claude. اللوجن محفوظ في `/workspaces/.ai-login`، بره المشروع، فما بيترفعش على GitHub. والمكان ده بيفضل بعد القفل وبعد Rebuild (رسمي، وRebuild اتجرّب).
+بيدخّلك Codex الأول وبعده Claude. اللوجن محفوظ في `/workspaces/.ai-login`، بره المشروع، فما بيترفعش على GitHub. والمكان ده بيفضل بعد القفل وبعد Rebuild (رسمي، والاتنين اتجرّبوا).
 
 لو Codex رفض الكود: فعّل Device code login من إعدادات الأمان في ChatGPT، وعيد الأمر (رسمي).
 
