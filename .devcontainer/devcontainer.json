@@ -1,0 +1,18 @@
+{
+  "name": "Claude + Codex",
+  // الصورة الافتراضية بتاعة Codespaces: مساحتها نفسها ما بتتحسبش من الحد المجاني.
+  "image": "mcr.microsoft.com/devcontainers/universal:6-linux",
+  // أصغر جهاز.
+  "hostRequirements": { "cpus": 2 },
+  // اللوجن بيتحفظ في /workspaces وبره الريبو، فبيفضل بعد القفل وبعد Rebuild، وعمره ما يترفع مع الملفات.
+  "containerEnv": {
+    "CLAUDE_CONFIG_DIR": "/workspaces/.ai-login/claude",
+    "CODEX_HOME": "/workspaces/.ai-login/codex"
+  },
+  "onCreateCommand": "bash .devcontainer/setup.sh",
+  "customizations": {
+    "vscode": {
+      "extensions": ["anthropic.claude-code", "openai.chatgpt"]
+    }
+  }
+}
