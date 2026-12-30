@@ -1,10 +1,12 @@
 {
   "name": "Claude + Codex",
-  // صورة صغيرة عن قصد. الصورة الكبيرة (universal) ظهرت في صفحة Codespaces حوالي 14 جيجا من حد الـ 15.
+  // صورة صغيرة عن قصد. الصورة الكبيرة (universal) ظهرت في صفحة Codespaces بين 13 و14 جيجا من حد الـ 15، ودي حوالي 4.5.
   "image": "mcr.microsoft.com/devcontainers/javascript-node:24",
   "features": { "ghcr.io/devcontainers/features/github-cli:1": {} },
   // أصغر جهاز.
   "hostRequirements": { "cpus": 2 },
+  // Codex بيعزل كل أمر جوه قفص صغير (bubblewrap)، وإعدادات Docker العادية بتمنع القفص ده يشتغل.
+  "runArgs": ["--security-opt", "seccomp=unconfined", "--security-opt", "apparmor=unconfined"],
   // اللوجن بيتحفظ في /workspaces وبره الريبو، فبيفضل بعد القفل وبعد Rebuild، وعمره ما يترفع مع الملفات.
   "containerEnv": {
     "CLAUDE_CONFIG_DIR": "/workspaces/.ai-login/claude",
