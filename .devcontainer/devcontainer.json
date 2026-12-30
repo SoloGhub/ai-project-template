@@ -1,7 +1,8 @@
 {
   "name": "Claude + Codex",
-  // الصورة الافتراضية بتاعة Codespaces: مساحتها نفسها ما بتتحسبش من الحد المجاني.
-  "image": "mcr.microsoft.com/devcontainers/universal:6-linux",
+  // صورة صغيرة عن قصد. الصورة الكبيرة (universal) ظهرت في صفحة Codespaces حوالي 14 جيجا من حد الـ 15.
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:24",
+  "features": { "ghcr.io/devcontainers/features/github-cli:1": {} },
   // أصغر جهاز.
   "hostRequirements": { "cpus": 2 },
   // اللوجن بيتحفظ في /workspaces وبره الريبو، فبيفضل بعد القفل وبعد Rebuild، وعمره ما يترفع مع الملفات.
